@@ -1,0 +1,10 @@
+body{
+    width: 80%;
+    margin: auto;
+}
+
+.button-div{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
