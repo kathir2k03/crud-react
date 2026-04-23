@@ -8,3 +8,11 @@ body{
     justify-content: center;
     gap: 10px;
 }
+
+.submitted-div{
+    position: fixed;
+    height: 100vh;
+    width: 100vh;
+    background-color: gray;
+    color: white;
+}

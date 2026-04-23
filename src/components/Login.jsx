@@ -1,5 +1,6 @@
-import { useState } from "react"
-
+import { useEffect, useState } from "react"
+import Dashboard from "./Dashboard"
+import { Link } from "react-router-dom"
 function Login (){
 
    const[userName, setUserName] = useState("")
@@ -7,6 +8,7 @@ function Login (){
    const[rePassword, setRePassword] = useState("")
    const[match, setMatch] = useState("")
    const[notMatch, setNotMatch] = useState("")
+   const[submitted, setSubmitted] = useState("")
    const[form, setForm] = useState([{
     name : "",
     pass : ""
@@ -43,7 +45,15 @@ function Login (){
            pass : password
         }])
     // console.log(form)
+    setUserName("")
+    setPassword("")
+    setRePassword("")
+    setMatch("")
+
+    setSubmitted("Form Submitted successfully")
    } 
+
+
 
   function clear(){
     
@@ -54,6 +64,16 @@ function Login (){
     console.log("User Name :",userName,'\n',"Password :",match)
     setForm([]) 
    }    
+
+//    useEffect(() => {
+//   if (submitted) {
+//     const timer = setTimeout(() => {
+//       setSubmitted("");
+//     }, 3000);
+
+//     return () => clearTimeout(timer); // cleanup
+//   }
+// }, [submitted]);
 
     return(
     <>
@@ -78,29 +98,22 @@ function Login (){
   </div> 
   <p>{notMatch}</p>
     <div className="button-div">
-    <button type="button" class="btn btn-secondary p-1 px-3 " onClick={clear}>Clear</button>         
-   <button type="button" class="btn btn-primary  p-1 px-3 " onClick={formSubmit}>Submit</button>   
+    <button type="button" className="btn btn-secondary p-1 px-3 " onClick={clear}>Clear</button>         
+   <button type="button" className="btn btn-primary  p-1 px-3 " onClick={formSubmit}>Submit</button>   
     </div> 
+{/* {submitted && (
+  <div className="submitted-div">
+    <h1>{submitted}</h1>
+  </div>
+)} */}
+<div>
+<Link to='/dashboard'>Dashboard</Link>
+</div>
+<div>
+<a href="/dashboard">using a Dashboard</a>
+</div>
 
-    {form ? 
-    <table>
-        <tr>
-        <th>Name</th>
-        <th>Password</th>          
-        </tr>
-<tbody>
-  {form.map((data, index)=> (
-    <tr key={index}>
-      <td>{data.name}</td>
-      <td>{data.pass}</td>
-    </tr>
-  ))}
-</tbody>
-    </table>
-    : "No Data Available"
-      
-    }
-
+<Dashboard form={form} userName={userName}/>
         </>
     )
 }
