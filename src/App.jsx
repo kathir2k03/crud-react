@@ -3,8 +3,12 @@ import './App.css'
 import Login from './components/Login'
 import Dashboard from './components/Dashboard'
 import ErrorPage from './components/ErrorPage'
+import { createContext } from 'react'
+
+export const contextA = createContext()
 
 function App() {
+const a = 'kathir'
 const route = createBrowserRouter([
   {
     path : '/',    
@@ -16,7 +20,11 @@ const route = createBrowserRouter([
   },
   {
     path : '*',
-    element : <ErrorPage/>
+    element : 
+    <contextA.Provider value={a}>
+<ErrorPage/>
+    </contextA.Provider>
+    
   }
 ])
 

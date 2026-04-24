@@ -1,6 +1,9 @@
-import { useEffect, useState } from "react"
+import { useEffect, useState, createContext } from "react"
 import Dashboard from "./Dashboard"
 import { Link } from "react-router-dom"
+
+export const UserContext = createContext()
+
 function Login (){
 
    const[userName, setUserName] = useState("")
@@ -106,14 +109,18 @@ function Login (){
     <h1>{submitted}</h1>
   </div>
 )} */}
-<div>
+{/* <div>
 <Link to='/dashboard'>Dashboard</Link>
 </div>
 <div>
 <a href="/dashboard">using a Dashboard</a>
-</div>
+</div> */}
 
-<Dashboard form={form} userName={userName}/>
+<UserContext.Provider value={form}>
+<Dashboard />
+</UserContext.Provider>
+
+
         </>
     )
 }
