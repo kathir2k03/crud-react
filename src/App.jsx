@@ -4,6 +4,7 @@ import Login from './components/Login'
 import Dashboard from './components/Dashboard'
 import ErrorPage from './components/ErrorPage'
 import { createContext } from 'react'
+import Posts from './components/post'
 
 export const contextA = createContext()
 
@@ -19,10 +20,14 @@ const route = createBrowserRouter([
     element : <Dashboard/>
   },
   {
+    path :'/posts/:id',
+    element : <Posts/>
+  },
+  {
     path : '*',
     element : 
     <contextA.Provider value={a}>
-<ErrorPage/>
+     <ErrorPage/>
     </contextA.Provider>
     
   }

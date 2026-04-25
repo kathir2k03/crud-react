@@ -109,16 +109,16 @@ function Login (){
     <h1>{submitted}</h1>
   </div>
 )} */}
-{/* <div>
+<div>
 <Link to='/dashboard'>Dashboard</Link>
 </div>
-<div>
+{/* <div>
 <a href="/dashboard">using a Dashboard</a>
 </div> */}
-
+{/* 
 <UserContext.Provider value={form}>
 <Dashboard />
-</UserContext.Provider>
+</UserContext.Provider> */}
 
 
         </>

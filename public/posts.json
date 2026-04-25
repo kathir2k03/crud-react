@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started",
+    "content": "Learn the basics of the platform.",
+    "author": "Kathiravan",
+    "createdAt": "2026-04-01",
+    "views": 120
+  },
+  {
+    "id": 2,
+    "title": "React Guide",
+    "content": "Introduction to React components and hooks.",
+    "author": "Arun",
+    "createdAt": "2026-04-02",
+    "views": 98
+  },
+  {
+    "id": 3,
+    "title": "API Integration",
+    "content": "How to fetch and handle API data.",
+    "author": "Vijay",
+    "createdAt": "2026-04-03",
+    "views": 150
+  },
+  {
+    "id": 4,
+    "title": "Authentication",
+    "content": "Implement login and signup features.",
+    "author": "Sneha",
+    "createdAt": "2026-04-04",
+    "views": 200
+  },
+  {
+    "id": 5,
+    "title": "State Management",
+    "content": "Using Redux and Context API.",
+    "author": "Kiran",
+    "createdAt": "2026-04-05",
+    "views": 175
+  },
+  {
+    "id": 6,
+    "title": "UI Design Tips",
+    "content": "Best practices for clean UI.",
+    "author": "Rahul",
+    "createdAt": "2026-04-06",
+    "views": 140
+  },
+  {
+    "id": 7,
+    "title": "Performance Optimization",
+    "content": "Improve app speed and efficiency.",
+    "author": "Meena",
+    "createdAt": "2026-04-07",
+    "views": 165
+  },
+  {
+    "id": 8,
+    "title": "Testing Basics",
+    "content": "Learn unit and integration testing.",
+    "author": "Anil",
+    "createdAt": "2026-04-08",
+    "views": 110
+  },
+  {
+    "id": 9,
+    "title": "Deployment",
+    "content": "How to deploy your app online.",
+    "author": "Divya",
+    "createdAt": "2026-04-09",
+    "views": 190
+  },
+  {
+    "id": 10,
+    "title": "Security Practices",
+    "content": "Keep your application secure.",
+    "author": "Suresh",
+    "createdAt": "2026-04-10",
+    "views": 210
+  }
+]
